@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T12:38:12Z",
+  "updated_at": "2026-12-08T12:38:01Z",
   "base_currency": "USD",
   "flights": [
     {
@@ -547,6 +547,10 @@
         {
           "date": "2026-12-07",
           "price": 995.59
+        },
+        {
+          "date": "2026-12-08",
+          "price": 995.59
         }
       ]
     },
@@ -863,38 +867,18 @@
       "return_date": "2027-01-08",
       "cabin": "economy",
       "cheapest": {
-        "price": 2176.89,
+        "price": 2279.19,
         "currency": "USD",
         "airline": "Royal Jordanian",
         "stops": 2,
-        "duration_min": 3009,
+        "duration_min": 2695,
         "depart_time": "2026-12-11T21:55",
-        "arrive_time": "2026-12-13T08:00",
+        "arrive_time": "2026-12-13T07:40",
         "deep_link": "https://www.expedia.com/Flights-Search?trip=roundtrip&leg1=DFW,DAM,2026-12-11&leg2=DAM,DFW,2027-01-08"
       },
       "options": [
         {
-          "price": 2176.89,
-          "currency": "USD",
-          "airline": "Royal Jordanian",
-          "stops": 2,
-          "duration_min": 3009,
-          "depart_time": "2026-12-11T21:55",
-          "arrive_time": "2026-12-13T08:00",
-          "deep_link": "https://www.expedia.com/Flights-Search?trip=roundtrip&leg1=DFW,DAM,2026-12-11&leg2=DAM,DFW,2027-01-08"
-        },
-        {
-          "price": 2176.89,
-          "currency": "USD",
-          "airline": "Royal Jordanian",
-          "stops": 2,
-          "duration_min": 2829,
-          "depart_time": "2026-12-11T21:55",
-          "arrive_time": "2026-12-13T05:00",
-          "deep_link": "https://www.expedia.com/Flights-Search?trip=roundtrip&leg1=DFW,DAM,2026-12-11&leg2=DAM,DFW,2027-01-08"
-        },
-        {
-          "price": 2182.19,
+          "price": 2279.19,
           "currency": "USD",
           "airline": "Royal Jordanian",
           "stops": 2,
@@ -904,7 +888,7 @@
           "deep_link": "https://www.expedia.com/Flights-Search?trip=roundtrip&leg1=DFW,DAM,2026-12-11&leg2=DAM,DFW,2027-01-08"
         },
         {
-          "price": 2182.19,
+          "price": 2279.19,
           "currency": "USD",
           "airline": "Royal Jordanian",
           "stops": 2,
@@ -914,7 +898,7 @@
           "deep_link": "https://www.expedia.com/Flights-Search?trip=roundtrip&leg1=DFW,DAM,2026-12-11&leg2=DAM,DFW,2027-01-08"
         },
         {
-          "price": 2182.19,
+          "price": 2279.19,
           "currency": "USD",
           "airline": "Royal Jordanian",
           "stops": 2,
@@ -924,7 +908,7 @@
           "deep_link": "https://www.expedia.com/Flights-Search?trip=roundtrip&leg1=DFW,DAM,2026-12-11&leg2=DAM,DFW,2027-01-08"
         },
         {
-          "price": 2182.19,
+          "price": 2279.19,
           "currency": "USD",
           "airline": "Royal Jordanian",
           "stops": 2,
@@ -932,12 +916,32 @@
           "depart_time": "2026-12-11T21:55",
           "arrive_time": "2026-12-13T03:15",
           "deep_link": "https://www.expedia.com/Flights-Search?trip=roundtrip&leg1=DFW,DAM,2026-12-11&leg2=DAM,DFW,2027-01-08"
+        },
+        {
+          "price": 2284.89,
+          "currency": "USD",
+          "airline": "Royal Jordanian",
+          "stops": 2,
+          "duration_min": 3009,
+          "depart_time": "2026-12-11T21:55",
+          "arrive_time": "2026-12-13T08:00",
+          "deep_link": "https://www.expedia.com/Flights-Search?trip=roundtrip&leg1=DFW,DAM,2026-12-11&leg2=DAM,DFW,2027-01-08"
+        },
+        {
+          "price": 2284.89,
+          "currency": "USD",
+          "airline": "Royal Jordanian",
+          "stops": 2,
+          "duration_min": 2829,
+          "depart_time": "2026-12-11T21:55",
+          "arrive_time": "2026-12-13T05:00",
+          "deep_link": "https://www.expedia.com/Flights-Search?trip=roundtrip&leg1=DFW,DAM,2026-12-11&leg2=DAM,DFW,2027-01-08"
         }
       ],
       "per_passenger": {
-        "adult": 2176.89,
-        "child": 1632.67,
-        "infant": 217.69
+        "adult": 2279.19,
+        "child": 1709.39,
+        "infant": 227.92
       },
       "price_history": [
         {
@@ -1163,6 +1167,10 @@
         {
           "date": "2026-12-07",
           "price": 2176.89
+        },
+        {
+          "date": "2026-12-08",
+          "price": 2279.19
         }
       ]
     }
