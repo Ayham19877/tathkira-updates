@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T12:38:04Z",
+  "updated_at": "2026-12-11T12:38:08Z",
   "base_currency": "USD",
   "flights": [
     {
@@ -559,6 +559,10 @@
         {
           "date": "2026-12-10",
           "price": 1008.39
+        },
+        {
+          "date": "2026-12-11",
+          "price": 1008.39
         }
       ]
     },
@@ -624,23 +628,23 @@
           "deep_link": "https://www.expedia.com/Flights-Search?trip=roundtrip&leg1=DFW,AMM,2027-03-09&leg2=AMM,DFW,2027-03-30"
         },
         {
-          "price": 1008.39,
+          "price": 995.59,
           "currency": "USD",
-          "airline": "Turkish Airlines",
+          "airline": "Qatar Airways",
           "stops": 2,
-          "duration_min": 3245,
-          "depart_time": "2027-03-09T20:20",
-          "arrive_time": "2027-03-11T00:40",
+          "duration_min": 3185,
+          "depart_time": "2027-03-09T22:55",
+          "arrive_time": "2027-03-11T09:10",
           "deep_link": "https://www.expedia.com/Flights-Search?trip=roundtrip&leg1=DFW,AMM,2027-03-09&leg2=AMM,DFW,2027-03-30"
         },
         {
-          "price": 1008.39,
+          "price": 995.59,
           "currency": "USD",
-          "airline": "Turkish Airlines",
+          "airline": "Qatar Airways",
           "stops": 2,
-          "duration_min": 2700,
-          "depart_time": "2027-03-09T20:20",
-          "arrive_time": "2027-03-11T00:40",
+          "duration_min": 2800,
+          "depart_time": "2027-03-09T22:55",
+          "arrive_time": "2027-03-11T09:10",
           "deep_link": "https://www.expedia.com/Flights-Search?trip=roundtrip&leg1=DFW,AMM,2027-03-09&leg2=AMM,DFW,2027-03-30"
         }
       ],
@@ -865,6 +869,10 @@
         {
           "date": "2026-12-09",
           "price": 995.59
+        },
+        {
+          "date": "2026-12-11",
+          "price": 995.59
         }
       ]
     },
@@ -879,81 +887,81 @@
       "return_date": "2027-01-08",
       "cabin": "economy",
       "cheapest": {
-        "price": 2284.89,
+        "price": 2157.19,
         "currency": "USD",
-        "airline": "Royal Jordanian",
+        "airline": "Turkish Airlines",
         "stops": 2,
-        "duration_min": 3924,
-        "depart_time": "2026-12-11T21:55",
-        "arrive_time": "2026-12-13T23:15",
+        "duration_min": 2845,
+        "depart_time": "2026-12-11T20:20",
+        "arrive_time": "2026-12-13T04:40",
         "deep_link": "https://www.expedia.com/Flights-Search?trip=roundtrip&leg1=DFW,DAM,2026-12-11&leg2=DAM,DFW,2027-01-08"
       },
       "options": [
         {
-          "price": 2284.89,
+          "price": 2157.19,
           "currency": "USD",
-          "airline": "Royal Jordanian",
+          "airline": "Turkish Airlines",
           "stops": 2,
-          "duration_min": 3924,
-          "depart_time": "2026-12-11T21:55",
-          "arrive_time": "2026-12-13T23:15",
+          "duration_min": 2845,
+          "depart_time": "2026-12-11T20:20",
+          "arrive_time": "2026-12-13T04:40",
           "deep_link": "https://www.expedia.com/Flights-Search?trip=roundtrip&leg1=DFW,DAM,2026-12-11&leg2=DAM,DFW,2027-01-08"
         },
         {
-          "price": 2284.89,
+          "price": 2157.19,
           "currency": "USD",
-          "airline": "Royal Jordanian",
+          "airline": "Turkish Airlines",
           "stops": 2,
-          "duration_min": 3009,
-          "depart_time": "2026-12-11T21:55",
-          "arrive_time": "2026-12-13T08:00",
+          "duration_min": 2615,
+          "depart_time": "2026-12-11T20:20",
+          "arrive_time": "2026-12-13T04:40",
           "deep_link": "https://www.expedia.com/Flights-Search?trip=roundtrip&leg1=DFW,DAM,2026-12-11&leg2=DAM,DFW,2027-01-08"
         },
         {
-          "price": 2455.69,
+          "price": 2157.19,
           "currency": "USD",
-          "airline": "Royal Jordanian",
+          "airline": "Turkish Airlines",
           "stops": 2,
-          "duration_min": 3630,
-          "depart_time": "2026-12-11T21:55",
-          "arrive_time": "2026-12-13T23:15",
+          "duration_min": 2595,
+          "depart_time": "2026-12-11T20:20",
+          "arrive_time": "2026-12-13T00:30",
           "deep_link": "https://www.expedia.com/Flights-Search?trip=roundtrip&leg1=DFW,DAM,2026-12-11&leg2=DAM,DFW,2027-01-08"
         },
         {
-          "price": 2455.69,
+          "price": 2157.19,
           "currency": "USD",
-          "airline": "Royal Jordanian",
+          "airline": "Turkish Airlines",
           "stops": 2,
-          "duration_min": 3405,
-          "depart_time": "2026-12-11T21:55",
-          "arrive_time": "2026-12-13T23:15",
+          "duration_min": 2365,
+          "depart_time": "2026-12-11T20:20",
+          "arrive_time": "2026-12-13T00:30",
           "deep_link": "https://www.expedia.com/Flights-Search?trip=roundtrip&leg1=DFW,DAM,2026-12-11&leg2=DAM,DFW,2027-01-08"
         },
         {
-          "price": 2455.69,
+          "price": 2237.19,
           "currency": "USD",
-          "airline": "Royal Jordanian",
+          "airline": "Turkish Airlines",
           "stops": 2,
-          "duration_min": 2715,
-          "depart_time": "2026-12-11T21:55",
-          "arrive_time": "2026-12-13T08:00",
+          "duration_min": 2845,
+          "depart_time": "2026-12-11T20:20",
+          "arrive_time": "2026-12-13T04:40",
           "deep_link": "https://www.expedia.com/Flights-Search?trip=roundtrip&leg1=DFW,DAM,2026-12-11&leg2=DAM,DFW,2027-01-08"
         },
         {
-          "price": 2455.69,
+          "price": 2237.19,
           "currency": "USD",
-          "airline": "Royal Jordanian",
+          "airline": "Turkish Airlines",
           "stops": 2,
-          "duration_min": 2490,
-          "depart_time": "2026-12-11T21:55",
-          "arrive_time": "2026-12-13T08:00",
+          "duration_min": 2615,
+          "depart_time": "2026-12-11T20:20",
+          "arrive_time": "2026-12-13T04:40",
           "deep_link": "https://www.expedia.com/Flights-Search?trip=roundtrip&leg1=DFW,DAM,2026-12-11&leg2=DAM,DFW,2027-01-08"
         }
       ],
       "per_passenger": {
-        "adult": 2284.89,
-        "child": 1713.67,
-        "infant": 228.49
+        "adult": 2157.19,
+        "child": 1617.89,
+        "infant": 215.72
       },
       "price_history": [
         {
@@ -1191,6 +1199,10 @@
         {
           "date": "2026-12-10",
           "price": 2284.89
+        },
+        {
+          "date": "2026-12-11",
+          "price": 2157.19
         }
       ]
     }
