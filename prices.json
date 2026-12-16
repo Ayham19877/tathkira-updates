@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T12:38:05Z",
+  "updated_at": "2026-12-16T12:37:58Z",
   "base_currency": "USD",
   "flights": [
     {
@@ -251,32 +251,12 @@
         "currency": "USD",
         "airline": "Turkish Airlines",
         "stops": 2,
-        "duration_min": 2860,
+        "duration_min": 2620,
         "depart_time": "2027-01-19T20:20",
-        "arrive_time": "2027-01-21T04:40",
+        "arrive_time": "2027-01-21T00:40",
         "deep_link": "https://www.expedia.com/Flights-Search?trip=roundtrip&leg1=DFW,AMM,2027-01-19&leg2=AMM,DFW,2027-02-09"
       },
       "options": [
-        {
-          "price": 1008.39,
-          "currency": "USD",
-          "airline": "Turkish Airlines",
-          "stops": 2,
-          "duration_min": 2860,
-          "depart_time": "2027-01-19T20:20",
-          "arrive_time": "2027-01-21T04:40",
-          "deep_link": "https://www.expedia.com/Flights-Search?trip=roundtrip&leg1=DFW,AMM,2027-01-19&leg2=AMM,DFW,2027-02-09"
-        },
-        {
-          "price": 1008.39,
-          "currency": "USD",
-          "airline": "Turkish Airlines",
-          "stops": 2,
-          "duration_min": 2670,
-          "depart_time": "2027-01-19T20:20",
-          "arrive_time": "2027-01-21T04:40",
-          "deep_link": "https://www.expedia.com/Flights-Search?trip=roundtrip&leg1=DFW,AMM,2027-01-19&leg2=AMM,DFW,2027-02-09"
-        },
         {
           "price": 1008.39,
           "currency": "USD",
@@ -313,6 +293,26 @@
           "airline": "Qatar Airways",
           "stops": 2,
           "duration_min": 2905,
+          "depart_time": "2027-01-19T17:30",
+          "arrive_time": "2027-01-20T23:35",
+          "deep_link": "https://www.expedia.com/Flights-Search?trip=roundtrip&leg1=DFW,AMM,2027-01-19&leg2=AMM,DFW,2027-02-09"
+        },
+        {
+          "price": 1054.59,
+          "currency": "USD",
+          "airline": "Qatar Airways",
+          "stops": 2,
+          "duration_min": 2575,
+          "depart_time": "2027-01-19T17:30",
+          "arrive_time": "2027-01-20T23:35",
+          "deep_link": "https://www.expedia.com/Flights-Search?trip=roundtrip&leg1=DFW,AMM,2027-01-19&leg2=AMM,DFW,2027-02-09"
+        },
+        {
+          "price": 1057.19,
+          "currency": "USD",
+          "airline": "Qatar Airways",
+          "stops": 2,
+          "duration_min": 3660,
           "depart_time": "2027-01-19T17:30",
           "arrive_time": "2027-01-20T23:35",
           "deep_link": "https://www.expedia.com/Flights-Search?trip=roundtrip&leg1=DFW,AMM,2027-01-19&leg2=AMM,DFW,2027-02-09"
@@ -578,6 +578,10 @@
         },
         {
           "date": "2026-12-15",
+          "price": 1008.39
+        },
+        {
+          "date": "2026-12-16",
           "price": 1008.39
         }
       ]
