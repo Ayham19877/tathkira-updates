@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T12:38:11Z",
+  "updated_at": "2026-12-18T12:38:00Z",
   "base_currency": "USD",
   "flights": [
     {
@@ -278,7 +278,7 @@
           "deep_link": "https://www.expedia.com/Flights-Search?trip=roundtrip&leg1=DFW,AMM,2027-01-19&leg2=AMM,DFW,2027-02-09"
         },
         {
-          "price": 1067.19,
+          "price": 1017.19,
           "currency": "USD",
           "airline": "Emirates",
           "stops": 2,
@@ -288,7 +288,7 @@
           "deep_link": "https://www.expedia.com/Flights-Search?trip=roundtrip&leg1=DFW,AMM,2027-01-19&leg2=AMM,DFW,2027-02-09"
         },
         {
-          "price": 1067.19,
+          "price": 1017.19,
           "currency": "USD",
           "airline": "Emirates",
           "stops": 2,
@@ -298,7 +298,7 @@
           "deep_link": "https://www.expedia.com/Flights-Search?trip=roundtrip&leg1=DFW,AMM,2027-01-19&leg2=AMM,DFW,2027-02-09"
         },
         {
-          "price": 1067.19,
+          "price": 1017.19,
           "currency": "USD",
           "airline": "Emirates",
           "stops": 2,
@@ -308,7 +308,7 @@
           "deep_link": "https://www.expedia.com/Flights-Search?trip=roundtrip&leg1=DFW,AMM,2027-01-19&leg2=AMM,DFW,2027-02-09"
         },
         {
-          "price": 1067.19,
+          "price": 1017.19,
           "currency": "USD",
           "airline": "Emirates",
           "stops": 2,
@@ -586,6 +586,10 @@
         },
         {
           "date": "2026-12-17",
+          "price": 1008.19
+        },
+        {
+          "date": "2026-12-18",
           "price": 1008.19
         }
       ]
