@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T12:38:14Z",
+  "updated_at": "2026-12-24T12:38:03Z",
   "base_currency": "USD",
   "flights": [
     {
@@ -247,18 +247,38 @@
       "return_date": "2027-02-09",
       "cabin": "economy",
       "cheapest": {
-        "price": 1007.99,
+        "price": 1008.19,
         "currency": "USD",
         "airline": "Turkish Airlines",
         "stops": 2,
-        "duration_min": 2620,
+        "duration_min": 2860,
         "depart_time": "2027-01-19T20:20",
-        "arrive_time": "2027-01-21T00:40",
+        "arrive_time": "2027-01-21T04:40",
         "deep_link": "https://www.expedia.com/Flights-Search?trip=roundtrip&leg1=DFW,AMM,2027-01-19&leg2=AMM,DFW,2027-02-09"
       },
       "options": [
         {
-          "price": 1007.99,
+          "price": 1008.19,
+          "currency": "USD",
+          "airline": "Turkish Airlines",
+          "stops": 2,
+          "duration_min": 2860,
+          "depart_time": "2027-01-19T20:20",
+          "arrive_time": "2027-01-21T04:40",
+          "deep_link": "https://www.expedia.com/Flights-Search?trip=roundtrip&leg1=DFW,AMM,2027-01-19&leg2=AMM,DFW,2027-02-09"
+        },
+        {
+          "price": 1008.19,
+          "currency": "USD",
+          "airline": "Turkish Airlines",
+          "stops": 2,
+          "duration_min": 2670,
+          "depart_time": "2027-01-19T20:20",
+          "arrive_time": "2027-01-21T04:40",
+          "deep_link": "https://www.expedia.com/Flights-Search?trip=roundtrip&leg1=DFW,AMM,2027-01-19&leg2=AMM,DFW,2027-02-09"
+        },
+        {
+          "price": 1008.19,
           "currency": "USD",
           "airline": "Turkish Airlines",
           "stops": 2,
@@ -268,7 +288,7 @@
           "deep_link": "https://www.expedia.com/Flights-Search?trip=roundtrip&leg1=DFW,AMM,2027-01-19&leg2=AMM,DFW,2027-02-09"
         },
         {
-          "price": 1007.99,
+          "price": 1008.19,
           "currency": "USD",
           "airline": "Turkish Airlines",
           "stops": 2,
@@ -296,32 +316,12 @@
           "depart_time": "2027-01-19T11:30",
           "arrive_time": "2027-01-20T22:15",
           "deep_link": "https://www.expedia.com/Flights-Search?trip=roundtrip&leg1=DFW,AMM,2027-01-19&leg2=AMM,DFW,2027-02-09"
-        },
-        {
-          "price": 1080.19,
-          "currency": "USD",
-          "airline": "Emirates",
-          "stops": 2,
-          "duration_min": 3070,
-          "depart_time": "2027-01-19T11:30",
-          "arrive_time": "2027-01-20T17:05",
-          "deep_link": "https://www.expedia.com/Flights-Search?trip=roundtrip&leg1=DFW,AMM,2027-01-19&leg2=AMM,DFW,2027-02-09"
-        },
-        {
-          "price": 1080.19,
-          "currency": "USD",
-          "airline": "Emirates",
-          "stops": 2,
-          "duration_min": 3640,
-          "depart_time": "2027-01-19T11:30",
-          "arrive_time": "2027-01-21T09:30",
-          "deep_link": "https://www.expedia.com/Flights-Search?trip=roundtrip&leg1=DFW,AMM,2027-01-19&leg2=AMM,DFW,2027-02-09"
         }
       ],
       "per_passenger": {
-        "adult": 1007.99,
-        "child": 755.99,
-        "infant": 100.8
+        "adult": 1008.19,
+        "child": 756.14,
+        "infant": 100.82
       },
       "price_history": [
         {
@@ -611,6 +611,10 @@
         {
           "date": "2026-12-23",
           "price": 1007.99
+        },
+        {
+          "date": "2026-12-24",
+          "price": 1008.19
         }
       ]
     },
