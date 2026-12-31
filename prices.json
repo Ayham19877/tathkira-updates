@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T12:38:01Z",
+  "updated_at": "2026-12-31T12:38:04Z",
   "base_currency": "USD",
   "flights": [
     {
@@ -78,8 +78,8 @@
           "currency": "USD",
           "airline": "Royal Jordanian",
           "stops": 1,
-          "duration_min": 1816,
-          "depart_time": "2027-01-19T15:09",
+          "duration_min": 2217,
+          "depart_time": "2027-01-19T08:28",
           "arrive_time": "2027-01-20T15:50",
           "deep_link": "https://www.expedia.com/Flights-Search?trip=roundtrip&leg1=DFW,AMM,2027-01-19&leg2=AMM,DFW,2027-02-09"
         }
@@ -113,6 +113,10 @@
         {
           "date": "2026-12-30",
           "price": 1008.19
+        },
+        {
+          "date": "2026-12-31",
+          "price": 1008.19
         }
       ]
     },
@@ -127,7 +131,7 @@
       "return_date": "2027-03-30",
       "cabin": "economy",
       "cheapest": {
-        "price": 1008.39,
+        "price": 1008.19,
         "currency": "USD",
         "airline": "Turkish Airlines",
         "stops": 2,
@@ -138,7 +142,7 @@
       },
       "options": [
         {
-          "price": 1008.39,
+          "price": 1008.19,
           "currency": "USD",
           "airline": "Turkish Airlines",
           "stops": 2,
@@ -148,7 +152,7 @@
           "deep_link": "https://www.expedia.com/Flights-Search?trip=roundtrip&leg1=DFW,AMM,2027-03-09&leg2=AMM,DFW,2027-03-30"
         },
         {
-          "price": 1008.39,
+          "price": 1008.19,
           "currency": "USD",
           "airline": "Turkish Airlines",
           "stops": 2,
@@ -158,7 +162,7 @@
           "deep_link": "https://www.expedia.com/Flights-Search?trip=roundtrip&leg1=DFW,AMM,2027-03-09&leg2=AMM,DFW,2027-03-30"
         },
         {
-          "price": 1008.39,
+          "price": 1008.19,
           "currency": "USD",
           "airline": "Turkish Airlines",
           "stops": 2,
@@ -168,7 +172,7 @@
           "deep_link": "https://www.expedia.com/Flights-Search?trip=roundtrip&leg1=DFW,AMM,2027-03-09&leg2=AMM,DFW,2027-03-30"
         },
         {
-          "price": 1008.39,
+          "price": 1008.19,
           "currency": "USD",
           "airline": "Turkish Airlines",
           "stops": 2,
@@ -199,9 +203,9 @@
         }
       ],
       "per_passenger": {
-        "adult": 1008.39,
-        "child": 756.29,
-        "infant": 100.84
+        "adult": 1008.19,
+        "child": 756.14,
+        "infant": 100.82
       },
       "price_history": [
         {
@@ -215,6 +219,10 @@
         {
           "date": "2026-12-29",
           "price": 1008.39
+        },
+        {
+          "date": "2026-12-31",
+          "price": 1008.19
         }
       ]
     }
